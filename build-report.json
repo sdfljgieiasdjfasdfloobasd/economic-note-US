@@ -5,7 +5,7 @@
   "observations": 8664198,
   "dataBytesBeforeCompression": 1404558819,
   "dataBytesAfterCompression": 144447322,
-  "siteBytes": 146733445,
+  "siteBytes": 146744690,
   "sourceUnchanged": true,
   "publicationCounts": {
     "included": 32936,
@@ -23,5 +23,5 @@
   ],
   "mode": "cloud",
   "automaticProviderUpdates": true,
-  "frontendVersion": "e327d6eca7cb7edf1a36"
+  "frontendVersion": "89e611e10947c20049f4"
 }
