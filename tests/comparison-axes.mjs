@@ -5,7 +5,7 @@ const s=(unit,axis)=>({unit,axis,observations:[]});
 let a=comparisonAxes([s('千人','left'),s('%','right'),s('Percent','right')]);assert.equal(a.groups.right.length,2);assert.equal(a.units.right,'%');
 a=comparisonAxes([s('%'),s('千人','left'),s('%','right')]);assert.equal(a.groups.left.length,1);assert.equal(a.groups.right.length,2);
 assert.throws(()=>comparisonAxes([s('千人','left'),s('%','left')]),/異なる単位/);
-assert.throws(()=>comparisonAxes([s('千人'),s('%'),s('指数')]),/3種類以上/);
+assert.throws(()=>comparisonAxes([s('千人'),s('%'),s('指数'),s('USD')]),/4種類以上/);
 assert.equal(comparisonAxes([s('千人','right')]).groups.right.length,1);
 assert.equal(comparisonAxes([]).groups.left.length,0);
 const fixed=resolveAxis([-5,10],{},{min:-100,max:500});assert.equal(fixed.min,-100);assert.equal(fixed.max,500);assert.equal(fixed.ticks.at(-1),500);
@@ -18,5 +18,15 @@ const rate={frequency:'Daily',unit:'%',observations:[row('2016-01-01',.25),row('
 const shown=displaySeries([prepare(payroll,'delta1','M','last'),prepare(rate,'level','M','last')],'native','2016-01-01','2016-02-29');
 assert.deepEqual(shown.map(x=>x.observations.map(r=>r.value)),[[100,-25],[.5,.75]]);
 assert.equal(comparisonTable(shown).rows.length,2);
-assert.deepEqual(employmentInflationPreset.map(s=>s.axis),['left','right','right']);
+assert.deepEqual(employmentInflationPreset.map(s=>s.axis),['left','right2','right']);
 console.log('PASS: dual axes, unit protection, manual limits, historical transforms and monthly alignment');
+
+const three=comparisonAxes([s('千人','left'),s('%','right'),s('%','right2')]);
+assert.equal(three.groups.right.length,1);assert.equal(three.groups.right2.length,1);
+assert.equal(comparisonAxes([s('千人'),s('%'),s('指数')]).groups.right2.length,1);
+assert.equal(comparisonAxes([s('%','right2')]).groups.right2.length,1);
+assert.throws(()=>comparisonAxes([s('指数','right2'),s('%','right2')]),/右軸2/);
+assert.equal(employmentInflationPreset[1].metric,'qoq');assert.match(employmentInflationPreset[1].id,/SA/);
+assert.equal(resolveAxis([.1,.5],{},{min:-.2,max:1}).max,1);
+assert.equal(resolveAxis([2,5],{},{min:0,max:6}).max,6);
+console.log('PASS: independent third axis, same-unit split and SA core CPI preset');

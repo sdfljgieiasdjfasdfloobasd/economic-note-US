@@ -1,5 +1,5 @@
-import {hierarchyMetadata} from './publication-hierarchy.mjs?v=89e611e10947c20049f4';
-import {statisticalGroup} from './explorer-groups.mjs?v=89e611e10947c20049f4';
+import {hierarchyMetadata} from './publication-hierarchy.mjs?v=cfda5d6dcc94d8c2f91b';
+import {statisticalGroup} from './explorer-groups.mjs?v=cfda5d6dcc94d8c2f91b';
 export const categoryNames={'import-prices':'物価',cpi:'物価',pce:'物価',ppi:'物価',employment:'労働市場',labor:'労働市場',expectations:'期待インフレ',sp:'企業活動・PMI',ism:'企業活動・PMI',gdp:'GDP・国内需要',retail:'小売売上高',consumption:'消費','pce-nonprice':'所得・消費・貯蓄',housing:'住宅建設',production:'鉱工業生産'};
 export function workbookPath(d,s){
  const publication=d.title===d.label?d.title:`${d.title} / ${d.label}`;
