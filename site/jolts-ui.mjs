@@ -1,7 +1,7 @@
-import {setupEmploymentCharts} from './employment-charts.mjs?v=bd2ac8367e1c3714bb70';
-import {transform,compatibleUnit} from './explorer-math.mjs?v=bd2ac8367e1c3714bb70';
-import {joltsHierarchy} from './publication-hierarchy-data.mjs?v=bd2ac8367e1c3714bb70';
-import {industryDefinitions} from './contributions.mjs?v=bd2ac8367e1c3714bb70';
+import {setupEmploymentCharts} from './employment-charts.mjs?v=e327d6eca7cb7edf1a36';
+import {transform,compatibleUnit} from './explorer-math.mjs?v=e327d6eca7cb7edf1a36';
+import {joltsHierarchy} from './publication-hierarchy-data.mjs?v=e327d6eca7cb7edf1a36';
+import {industryDefinitions} from './contributions.mjs?v=e327d6eca7cb7edf1a36';
 export const joltsMeasures=[['JO','求人数'],['HI','採用数'],['QU','自発的離職'],['LD','解雇・レイオフ'],['OS','その他離職'],['TS','総離職']];
 const displayMeasures=[...joltsMeasures,['VU','V/Uレシオ']];
 export function vuInputs(series,season){return [series.find(s=>s.category==='求人・採用（JOLTS）'&&s.measure==='JO'&&s.industryCode==='000000'&&s.unit==='千人'&&s.seasonal===season),series.find(s=>s.id===`local:CPS_Main_${season}:Unemployed`)]}
