@@ -1,4 +1,4 @@
-import {setRevisionReport} from './revision-view.mjs?v=b8dea79cb5ea4a3c14a0';
+import {setRevisionReport} from './revision-view.mjs?v=36a76f11a83ec8f4664f';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const kinds={added:'追加',revised:'改定',removed:'欠損・削除',status:'公表状態の変更'};
 const fmt=v=>v==null?'—':Number(v).toLocaleString('ja-JP',{minimumFractionDigits:3,maximumFractionDigits:3});

@@ -1,8 +1,8 @@
-import {valuesFor} from './analytics.mjs?v=b8dea79cb5ea4a3c14a0';
-import {transform,compatibleUnit,frequency} from './explorer-math.mjs?v=b8dea79cb5ea4a3c14a0';
-import {axisScale,axisControls,dateTicks} from './chart-axis.mjs?v=b8dea79cb5ea4a3c14a0';
-import {attachTooltip} from './explorer-tooltip.mjs?v=b8dea79cb5ea4a3c14a0';
-import {seriesAttributions} from './expectation-presets.mjs?v=b8dea79cb5ea4a3c14a0';
+import {valuesFor} from './analytics.mjs?v=36a76f11a83ec8f4664f';
+import {transform,compatibleUnit,frequency} from './explorer-math.mjs?v=36a76f11a83ec8f4664f';
+import {axisScale,axisControls,dateTicks} from './chart-axis.mjs?v=36a76f11a83ec8f4664f';
+import {attachTooltip} from './explorer-tooltip.mjs?v=36a76f11a83ec8f4664f';
+import {seriesAttributions} from './expectation-presets.mjs?v=36a76f11a83ec8f4664f';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=v=>v==null||!Number.isFinite(v)?'—':Number(v).toLocaleString('ja-JP',{minimumFractionDigits:3,maximumFractionDigits:3});
 const date=d=>d.length===7?d+'-01':d;
