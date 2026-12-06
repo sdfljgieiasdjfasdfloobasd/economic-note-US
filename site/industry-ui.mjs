@@ -1,8 +1,8 @@
-import {axisScale,axisControls} from './chart-axis.mjs?v=cfda5d6dcc94d8c2f91b';
-import {transform,monthShift} from './explorer-math.mjs?v=cfda5d6dcc94d8c2f91b';
-import {niceAxis,dateTicks} from './chart-axis.mjs?v=cfda5d6dcc94d8c2f91b';
-import {industryDefinitions} from './contributions.mjs?v=cfda5d6dcc94d8c2f91b';
-import {attachTooltip} from './explorer-tooltip.mjs?v=cfda5d6dcc94d8c2f91b';
+import {axisScale,axisControls} from './chart-axis.mjs?v=8ff07515c0f34c37f67d';
+import {transform,monthShift} from './explorer-math.mjs?v=8ff07515c0f34c37f67d';
+import {niceAxis,dateTicks} from './chart-axis.mjs?v=8ff07515c0f34c37f67d';
+import {industryDefinitions} from './contributions.mjs?v=8ff07515c0f34c37f67d';
+import {attachTooltip} from './explorer-tooltip.mjs?v=8ff07515c0f34c37f67d';
 export const joltsIndustries=['110099','230000','300000','400000','510000','510099','540099','600000','700000','810000','900000'];
 export function industryIds(catalog,type){
  if(type==='adp')return {total:'adp:M:National:U.S.:SA',industries:industryDefinitions.slice(0,10).map(s=>({...s,id:'adp:M:Industry:'+({'Mining and logging':'Natural resources and mining','Private education and health services':'Education and health services'}[s.name]||s.name)+':SA'}))};
