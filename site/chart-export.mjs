@@ -1,5 +1,5 @@
-import {chartPdf} from './static-pdf.mjs?v=11a3d370bf6f0487876b';
-import {seriesAttributions} from './expectation-presets.mjs?v=11a3d370bf6f0487876b';
+import {chartPdf} from './static-pdf.mjs?v=016a9625458b5cfd3a82';
+import {seriesAttributions} from './expectation-presets.mjs?v=016a9625458b5cfd3a82';
 const NS='http://www.w3.org/2000/svg';
 const query=s=>document.querySelector(s),text=s=>query(s)?.textContent?.trim()||'',value=s=>query(s)?.value||'',choice=s=>query(s)?.selectedOptions?.[0]?.textContent?.trim()||'';
 export const filename=(title,format)=>`${title.replace(/[\\/:*?"<>|\x00-\x1f]/g,'_').slice(0,100)||'経済グラフ'}_${new Date().toISOString().slice(0,10)}.${format}`;
