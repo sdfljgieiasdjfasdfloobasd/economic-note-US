@@ -1,14 +1,14 @@
-import {comparisonCopy,metricLabel,comparisonTable} from './analysis-math.mjs?v=e918775490eb228ea5ac';
-import {mountRevisionView} from './revision-view.mjs?v=e918775490eb228ea5ac';
-import {seriesAttribution,seriesAttributions} from './expectation-presets.mjs?v=e918775490eb228ea5ac';
-import {axisScale,axisControls} from './chart-axis.mjs?v=e918775490eb228ea5ac';
-import {explorerPickerItem} from './series-tree.mjs?v=e918775490eb228ea5ac';
-import {setupSeriesPicker} from './series-picker.mjs?v=e918775490eb228ea5ac';
-import {niceAxis} from './chart-axis.mjs?v=e918775490eb228ea5ac';
-import {metrics,pageMetrics,frequency} from './explorer-math.mjs?v=e918775490eb228ea5ac';
-import {prepare,displaySeries,pairSeries} from './analysis-math.mjs?v=e918775490eb228ea5ac';
-import {regress} from './analytics.mjs?v=e918775490eb228ea5ac';
-import {attachTooltip} from './explorer-tooltip.mjs?v=e918775490eb228ea5ac';
+import {comparisonCopy,metricLabel,comparisonTable} from './analysis-math.mjs?v=0dd98979652ed24c4149';
+import {mountRevisionView} from './revision-view.mjs?v=0dd98979652ed24c4149';
+import {seriesAttribution,seriesAttributions} from './expectation-presets.mjs?v=0dd98979652ed24c4149';
+import {axisScale,axisControls} from './chart-axis.mjs?v=0dd98979652ed24c4149';
+import {explorerPickerItem} from './series-tree.mjs?v=0dd98979652ed24c4149';
+import {setupSeriesPicker} from './series-picker.mjs?v=0dd98979652ed24c4149';
+import {niceAxis} from './chart-axis.mjs?v=0dd98979652ed24c4149';
+import {metrics,pageMetrics,frequency} from './explorer-math.mjs?v=0dd98979652ed24c4149';
+import {prepare,displaySeries,pairSeries} from './analysis-math.mjs?v=0dd98979652ed24c4149';
+import {regress} from './analytics.mjs?v=0dd98979652ed24c4149';
+import {attachTooltip} from './explorer-tooltip.mjs?v=0dd98979652ed24c4149';
 const colors=['#007e72','#d58b35','#526bc4','#bd527f','#8a6b42','#299bb0','#7845a1','#656b75'];
 export function setupAnalysis({request,esc,fmt,csv,getToken}){
  const root=document.createElement('section');root.id='analysis-view';root.hidden=true;document.querySelector('main footer').before(root);
