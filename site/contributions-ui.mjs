@@ -1,7 +1,7 @@
-import {axisScale,axisControls} from './chart-axis.mjs?v=0851b300518e1513b863';
-import {niceAxis} from './chart-axis.mjs?v=0851b300518e1513b863';
-import {buildContributions,stackContributions} from './contributions.mjs?v=0851b300518e1513b863';
-import {shiftMonth} from './analytics.mjs?v=0851b300518e1513b863';
+import {axisScale,axisControls} from './chart-axis.mjs?v=2564c0211a277b3bdeda';
+import {niceAxis} from './chart-axis.mjs?v=2564c0211a277b3bdeda';
+import {buildContributions,stackContributions} from './contributions.mjs?v=2564c0211a277b3bdeda';
+import {shiftMonth} from './analytics.mjs?v=2564c0211a277b3bdeda';
 export function setupContributions({esc,fmt}){
  const $=s=>document.querySelector(s),panel=$('#contribution-panel');
  let model=null,dataRef=null,rows=[],barMode='monthly',lineMode='ma3',chartType='stacked',range='36',hidden=new Set(),hiddenTotals=new Set(),active=-1,geometry=null;

@@ -1,1 +1,27 @@
-{"builtAt":"2026-12-12T05:57:08.186719+00:00","datasets":10,"explorerSeries":32950,"observations":8859330,"dataBytesBeforeCompression":1428699125,"dataBytesAfterCompression":146426784,"siteBytes":148698699,"sourceUnchanged":true,"publicationCounts":{"included":32950,"held_for_review":4282,"permission_required":59},"excluded":["原Excel","生の取得ファイル","改定履歴の保管庫","更新ログ","個人のお気に入り","ローカル設定・トークン","調査資料"],"mode":"cloud","automaticProviderUpdates":true,"frontendVersion":"0851b300518e1513b863"}
+{
+  "builtAt": "2026-12-12T10:10:02.332228+00:00",
+  "datasets": 10,
+  "explorerSeries": 32950,
+  "observations": 8859556,
+  "dataBytesBeforeCompression": 1427884445,
+  "dataBytesAfterCompression": 146051255,
+  "siteBytes": 148355501,
+  "sourceUnchanged": true,
+  "publicationCounts": {
+    "included": 32950,
+    "held_for_review": 4282,
+    "permission_required": 59
+  },
+  "excluded": [
+    "原Excel",
+    "生の取得ファイル",
+    "改定履歴の保管庫",
+    "更新ログ",
+    "個人のお気に入り",
+    "ローカル設定・トークン",
+    "調査資料"
+  ],
+  "mode": "cloud",
+  "automaticProviderUpdates": true,
+  "frontendVersion": "2564c0211a277b3bdeda"
+}
