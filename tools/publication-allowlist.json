@@ -131744,6 +131744,62 @@
     "policy:target-midpoint": [
       "board",
       "74b6838e1ebc9ef4d9f2d86f905b1ed6da0a847f20447fac38a7cc873b7930cd"
+    ],
+    "ust:yield:1": [
+      "board",
+      "27fddbfdb1ce7c5e9b60970b22bb4166534ab51e2465520ac0b1a1e036fce8fe"
+    ],
+    "ust:yield:2": [
+      "board",
+      "ac545fd95a37ad9e6c52185ddd747d7b1e16043910c1555480ce760609ea75ad"
+    ],
+    "ust:yield:5": [
+      "board",
+      "e8c89c487a0e693531931c8ef837d27710b4fec3cf552bfe01cc9dc98a2215e7"
+    ],
+    "ust:yield:7": [
+      "board",
+      "4a5fe680555e65a12c64d200f9fa469194c4ba28cfc71662da59e084e3d4864d"
+    ],
+    "ust:yield:10": [
+      "board",
+      "9d0b185fef2a6ae90a076664ce04d79edf8659d79ae4668ba4556320f822451c"
+    ],
+    "ust:yield:30": [
+      "board",
+      "623e883ca343b42374c86fe5b0d53d798354677b2f2efaed7c20700f62379048"
+    ],
+    "ust:spread:1-2": [
+      "board",
+      "1380bc07f799a7de106ee4a1a622895b68dce5085e2876db5609009c01db3a68"
+    ],
+    "ust:spread:2-5": [
+      "board",
+      "f8e7c3919db7d1143edaf7da2fb9d57b22df75d9ff7f4e1e6e692df247c0d259"
+    ],
+    "ust:spread:5-10": [
+      "board",
+      "222ee8dfd65a728a1702020f87462eb7da7b4b02c76e14a38b3b52ae3f3d5073"
+    ],
+    "ust:spread:10-30": [
+      "board",
+      "6d21aba2c988359ca9460829a194331bfa83b7563a6868334d82fad7425e69af"
+    ],
+    "ust:spread:2-10": [
+      "board",
+      "ffbf7fcf8046410732df7b52b7d09506ed8e6559fd88dbcfaf1247c481682c0b"
+    ],
+    "ust:spread:5-30": [
+      "board",
+      "1b445faed042244c1ce0d1bee98e5392e79442130f38c6160248a058de4720e7"
+    ],
+    "ust:fly:2-5-10": [
+      "board",
+      "9cf2b851e6b96206f84a7e365000b6dca2d403559d939bcb6c8a075dd53e1051"
+    ],
+    "ust:fly:5-10-30": [
+      "board",
+      "4c0c5594baddf656f8bd3aaad70c766ef6cfae0c0cf4c60c08d52e3a9ef6333a"
     ]
   },
   "datasets": {

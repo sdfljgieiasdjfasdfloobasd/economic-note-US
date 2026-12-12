@@ -42,6 +42,7 @@ jobs:
           python tests/real_retail.py
           python tests/indeed.py
           python tests/cloud.py
+          python tests/test_treasury_rates.py
           python tests/housing.py
           python tests/publication.py
           python tests/version_assets.py

@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-const {prepare,displaySeries,comparisonCopy,metricLabel,comparisonTable,explorerSelection}=await import(process.env.MATH_MODULE||'../dist/analysis-math.mjs');
+const {prepare,displaySeries,comparisonCopy,metricLabel,comparisonTable,explorerSelection}=await import(process.env.MATH_MODULE||'../site/analysis-math.mjs');
 const source={id:'test',label:'Same monthly index',seasonal:'SA',unit:'指数',frequency:'Monthly',observations:[100,110,121,133.1,null,146.41].map((value,i)=>({date:`2026-0${i+1}-01`,value,raw:value==null?null:String(value)}))};
 const first={id:'ex:test',metric:'qoq',hidden:true},copy=comparisonCopy(first,source,[first]);
 assert.equal(copy.id,first.id);assert.equal(copy.metric,'growth3');assert.equal(copy.hidden,false);assert.equal(first.hidden,true);

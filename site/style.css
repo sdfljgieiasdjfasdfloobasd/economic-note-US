@@ -295,3 +295,7 @@
 #real-retail-overview summary {cursor:pointer;font-weight:650}
 #real-retail-overview [data-method-id] {scroll-margin-top:24px}
 #real-retail-overview code {white-space:normal;overflow-wrap:anywhere}
+
+#an-axis-settings[hidden]{display:none}#an-axis-settings{margin:16px 0;padding:14px;background:#f1f6f8;border-radius:8px}#an-axis-settings .source-note{grid-column:1/-1;margin:0}.an-row label:has([data-an-axis]){min-width:130px;max-width:170px}
+
+.an-multiaxis-chart{overflow-x:auto}.an-multiaxis-chart>svg{display:block}
