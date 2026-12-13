@@ -1,15 +1,15 @@
-import {treasuryChoices} from './policy-overlay.mjs?v=2564c0211a277b3bdeda';
-import {comparisonCopy,metricLabel,comparisonTable,comparisonAxes,employmentInflationPreset} from './analysis-math.mjs?v=2564c0211a277b3bdeda';
-import {mountRevisionView} from './revision-view.mjs?v=2564c0211a277b3bdeda';
-import {seriesAttribution,seriesAttributions} from './expectation-presets.mjs?v=2564c0211a277b3bdeda';
-import {axisScale,axisControls,resolveAxis} from './chart-axis.mjs?v=2564c0211a277b3bdeda';
-import {explorerPickerItem} from './series-tree.mjs?v=2564c0211a277b3bdeda';
-import {setupSeriesPicker} from './series-picker.mjs?v=2564c0211a277b3bdeda';
-import {niceAxis} from './chart-axis.mjs?v=2564c0211a277b3bdeda';
-import {metrics,pageMetrics,frequency} from './explorer-math.mjs?v=2564c0211a277b3bdeda';
-import {prepare,displaySeries,pairSeries} from './analysis-math.mjs?v=2564c0211a277b3bdeda';
-import {regress} from './analytics.mjs?v=2564c0211a277b3bdeda';
-import {attachTooltip} from './explorer-tooltip.mjs?v=2564c0211a277b3bdeda';
+import {treasuryChoices} from './policy-overlay.mjs?v=247785eade495a7053ef';
+import {comparisonCopy,metricLabel,comparisonTable,comparisonAxes,employmentInflationPreset} from './analysis-math.mjs?v=247785eade495a7053ef';
+import {mountRevisionView} from './revision-view.mjs?v=247785eade495a7053ef';
+import {seriesAttribution,seriesAttributions} from './expectation-presets.mjs?v=247785eade495a7053ef';
+import {axisScale,axisControls,resolveAxis} from './chart-axis.mjs?v=247785eade495a7053ef';
+import {explorerPickerItem} from './series-tree.mjs?v=247785eade495a7053ef';
+import {setupSeriesPicker} from './series-picker.mjs?v=247785eade495a7053ef';
+import {niceAxis} from './chart-axis.mjs?v=247785eade495a7053ef';
+import {metrics,pageMetrics,frequency} from './explorer-math.mjs?v=247785eade495a7053ef';
+import {prepare,displaySeries,pairSeries} from './analysis-math.mjs?v=247785eade495a7053ef';
+import {regress} from './analytics.mjs?v=247785eade495a7053ef';
+import {attachTooltip} from './explorer-tooltip.mjs?v=247785eade495a7053ef';
 const colors=['#007e72','#d58b35','#526bc4','#bd527f','#8a6b42','#299bb0','#7845a1','#656b75'];
 export function setupAnalysis({request,esc,fmt,csv,getToken}){
  const root=document.createElement('section');root.id='analysis-view';root.hidden=true;document.querySelector('main footer').before(root);
