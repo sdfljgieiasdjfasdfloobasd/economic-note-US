@@ -1,4 +1,4 @@
-import {buildSeriesTree} from './series-tree.mjs?v=247785eade495a7053ef';
+import {buildSeriesTree} from './series-tree.mjs?v=c45f64eca3fe92aaf0f3';
 // Branch expansion and series selection are separate actions; filters keep pending items.
 export function setupSeriesPicker({host,getCurrent,onApply,onOpenTable,tableDatasetIds=[],limit=8,search=false}){
  const root=document.createElement('details');root.className='series-picker';root.open=true;
