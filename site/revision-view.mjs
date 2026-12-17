@@ -1,8 +1,8 @@
-import {valuesFor} from './analytics.mjs?v=fc5a4013df37ce1041f2';
-import {transform,compatibleUnit,frequency} from './explorer-math.mjs?v=fc5a4013df37ce1041f2';
-import {axisScale,axisControls,dateTicks} from './chart-axis.mjs?v=fc5a4013df37ce1041f2';
-import {attachTooltip} from './explorer-tooltip.mjs?v=fc5a4013df37ce1041f2';
-import {seriesAttributions} from './expectation-presets.mjs?v=fc5a4013df37ce1041f2';
+import {valuesFor} from './analytics.mjs?v=5b2b572fef69c43463b4';
+import {transform,compatibleUnit,frequency} from './explorer-math.mjs?v=5b2b572fef69c43463b4';
+import {axisScale,axisControls,dateTicks} from './chart-axis.mjs?v=5b2b572fef69c43463b4';
+import {attachTooltip} from './explorer-tooltip.mjs?v=5b2b572fef69c43463b4';
+import {seriesAttributions} from './expectation-presets.mjs?v=5b2b572fef69c43463b4';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=v=>v==null||!Number.isFinite(v)?'—':Number(v).toLocaleString('ja-JP',{minimumFractionDigits:3,maximumFractionDigits:3});
 const date=d=>d.length===7?d+'-01':d;
