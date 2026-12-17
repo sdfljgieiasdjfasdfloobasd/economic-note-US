@@ -1,8 +1,8 @@
-import {layoutPublicationSeries} from './publication-hierarchy.mjs?v=5b2b572fef69c43463b4';
-import {mountRevisionView,explorerRevisionInput,markRevisionCells} from './revision-view.mjs?v=5b2b572fef69c43463b4';
-import {seriesAttribution,seriesAttributions} from './expectation-presets.mjs?v=5b2b572fef69c43463b4';
-import {tableGroups,statisticalGroup} from './explorer-groups.mjs?v=5b2b572fef69c43463b4';
-import {transform,metrics,pageMetrics,metricApplicable,compatibleUnit,frequency,tableHeatRule,tableHeatLimit,tableHeatColor,manualHeatRule} from './explorer-math.mjs?v=5b2b572fef69c43463b4';
+import {layoutPublicationSeries} from './publication-hierarchy.mjs?v=d2b4cbecf891917dfac8';
+import {mountRevisionView,explorerRevisionInput,markRevisionCells} from './revision-view.mjs?v=d2b4cbecf891917dfac8';
+import {seriesAttribution,seriesAttributions} from './expectation-presets.mjs?v=d2b4cbecf891917dfac8';
+import {tableGroups,statisticalGroup} from './explorer-groups.mjs?v=d2b4cbecf891917dfac8';
+import {transform,metrics,pageMetrics,metricApplicable,compatibleUnit,frequency,tableHeatRule,tableHeatLimit,tableHeatColor,manualHeatRule} from './explorer-math.mjs?v=d2b4cbecf891917dfac8';
 export function publicationFilename(page,label,metric,dates,series=[]){
  const table=label.match(/Table (\d+(?:\.\d+)*U?)/)?.[1];
  const fs=[...new Set(series.map(s=>s.frequency).filter(Boolean))];

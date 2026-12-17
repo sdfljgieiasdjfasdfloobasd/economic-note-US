@@ -1,4 +1,4 @@
-import {valuesFor} from './analytics.mjs?v=5b2b572fef69c43463b4';
+import {valuesFor} from './analytics.mjs?v=d2b4cbecf891917dfac8';
 // Fixed identities/colors. These are a disjoint frontier of the saved BLS tree.
 export const industryDefinitions = [
  ['Mining and logging','鉱業・伐採業','#998260'],
