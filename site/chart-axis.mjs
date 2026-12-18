@@ -1,4 +1,4 @@
-import {mountPolicyOverlay} from './policy-overlay.mjs?v=d2b4cbecf891917dfac8';
+import {mountPolicyOverlay} from './policy-overlay.mjs?v=b2dc6bb64270c5fa42a3';
 // One scale for geometry and labels; keep full values in tooltips and tables.
 export function niceAxis(values,{include=[],count=5}={}){
  const ns=[...values,...include].filter(Number.isFinite);let lo=ns.length?Math.min(...ns):0,hi=ns.length?Math.max(...ns):1;

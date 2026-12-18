@@ -1,6 +1,6 @@
-import {axisScale,axisControls,dateTicks} from './chart-axis.mjs?v=d2b4cbecf891917dfac8';
-import {attachTooltip} from './explorer-tooltip.mjs?v=d2b4cbecf891917dfac8';
-import {industryDefinitions} from './contributions.mjs?v=d2b4cbecf891917dfac8';
+import {axisScale,axisControls,dateTicks} from './chart-axis.mjs?v=b2dc6bb64270c5fa42a3';
+import {attachTooltip} from './explorer-tooltip.mjs?v=b2dc6bb64270c5fa42a3';
+import {industryDefinitions} from './contributions.mjs?v=b2dc6bb64270c5fa42a3';
 
 const industryMap=new Map(industryDefinitions.map(s=>[s.name,s]));
 const industryDatasets=new Set(['employment','wages','hours']);
