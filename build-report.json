@@ -1,11 +1,11 @@
 {
-  "builtAt": "2026-12-27T22:55:45.313941+00:00",
+  "builtAt": "2026-12-29T02:20:29.933475+00:00",
   "datasets": 10,
   "explorerSeries": 32950,
   "observations": 8861680,
   "dataBytesBeforeCompression": 1428160486,
-  "dataBytesAfterCompression": 146131359,
-  "siteBytes": 148435959,
+  "dataBytesAfterCompression": 146137574,
+  "siteBytes": 148442174,
   "sourceUnchanged": true,
   "publicationCounts": {
     "included": 32950,
@@ -23,5 +23,5 @@
   ],
   "mode": "cloud",
   "automaticProviderUpdates": true,
-  "frontendVersion": "79c647b24bf500bd6928"
+  "frontendVersion": "49f6ed7b3ae8621b2f4c"
 }
