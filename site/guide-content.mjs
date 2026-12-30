@@ -1,5 +1,5 @@
-import {tableGroups} from './explorer-groups.mjs?v=49f6ed7b3ae8621b2f4c';
-import {hierarchyMetadata} from './publication-hierarchy.mjs?v=49f6ed7b3ae8621b2f4c';
+import {tableGroups} from './explorer-groups.mjs?v=2eb8f38496ed02b11a93';
+import {hierarchyMetadata} from './publication-hierarchy.mjs?v=2eb8f38496ed02b11a93';
 export const references=[['BEA NIPA Handbook（GDP・PCE・投資等の概念と推計方法）','https://www.bea.gov/resources/methodologies/nipa-handbook'],['BLS CPI Frequently Asked Questions（CPIの対象と指数の読み方）','https://www.bls.gov/cpi/questions-and-answers.htm']];
 export const GUIDE_VERSION='2026-10-18';
 export const pages=[
