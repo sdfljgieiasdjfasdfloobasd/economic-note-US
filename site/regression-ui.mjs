@@ -1,6 +1,6 @@
-import {axisScale,axisControls} from './chart-axis.mjs?v=115e8bb860ecb38e1bc5';
-import {niceAxis} from './chart-axis.mjs?v=115e8bb860ecb38e1bc5';
-import {alignPairs,regress,seasons,availableMetrics,shiftMonth} from './analytics.mjs?v=115e8bb860ecb38e1bc5';
+import {axisScale,axisControls} from './chart-axis.mjs?v=21bd727cb24367a74715';
+import {niceAxis} from './chart-axis.mjs?v=21bd727cb24367a74715';
+import {alignPairs,regress,seasons,availableMetrics,shiftMonth} from './analytics.mjs?v=21bd727cb24367a74715';
 export function setupRegression({getDataset,getManifest,esc,fmt,opts,itemOpts,validate,seriesData,csv}){
  const $=s=>document.querySelector(s);let ready=false,initializing=false,result=null,points=[],exports=[],meta=null;const sides={x:{},y:{}};
  const message=(text,error=false)=>{$('#reg-message').textContent=text;$('#reg-message').classList.toggle('error',error)};
